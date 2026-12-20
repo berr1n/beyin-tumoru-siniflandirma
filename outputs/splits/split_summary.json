@@ -1,0 +1,43 @@
+{
+  "split_version": "v2",
+  "seed": 42,
+  "merge_rule": "farklı hastalar arası birleştirme: Hamming <= 2 ve aynı sınıf",
+  "cross_patient_pairs_scanned": 81,
+  "cross_patient_pairs_merged": 5,
+  "cross_class_pairs": 18,
+  "n_groups": 229,
+  "largest_group_images": 50,
+  "method": "StratifiedGroupKFold(n_splits=20); folds 0-2 test, 3-5 val, 6-19 train; group = hasta + yakın kopya birleşimi",
+  "images": {
+    "train": 2108,
+    "val": 484,
+    "test": 472
+  },
+  "patients": {
+    "test": 35,
+    "train": 164,
+    "val": 34
+  },
+  "class_by_split": {
+    "test": {
+      "glioma": 267,
+      "meningioma": 62,
+      "pituitary": 143
+    },
+    "train": {
+      "glioma": 913,
+      "meningioma": 585,
+      "pituitary": 610
+    },
+    "val": {
+      "glioma": 246,
+      "meningioma": 61,
+      "pituitary": 177
+    }
+  },
+  "patient_overlap": {
+    "train-val": 0,
+    "train-test": 0,
+    "val-test": 0
+  }
+}

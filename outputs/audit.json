@@ -1,0 +1,48 @@
+{
+  "archive_sha256": {
+    "brainTumorDataPublic_767-1532.zip": "d18e896d14f7af791cdd3d9b9342f9f974742a06132effde5a5219209862b4ce",
+    "brainTumorDataPublic_2299-3064.zip": "9a673c55d139133cfbc57097bf155b5ac9f33684ee97f40bf2afba332d416a3a",
+    "brainTumorDataPublic_1-766.zip": "cdac0a7f4152cb34dd79b13543da96c37a6928ad8cb823e2662150b1a73ade54",
+    "brainTumorDataPublic_1533-2298.zip": "612d9f506c55c54db5f2f38b6d50741ef97a6d7c32b3e1be76e789674a97aefb"
+  },
+  "n_mat_found": 3064,
+  "n_mat_skipped_non_image": 0,
+  "n_valid": 3064,
+  "n_corrupt_or_skipped": 0,
+  "corrupt": [],
+  "non_image_files": [],
+  "class_counts": {
+    "meningioma": 708,
+    "pituitary": 930,
+    "glioma": 1426
+  },
+  "imbalance_ratio_max_min": 2.014,
+  "n_patients": 233,
+  "patients_per_class": {
+    "glioma": 89,
+    "meningioma": 82,
+    "pituitary": 62
+  },
+  "patients_with_multiple_classes": 0,
+  "image_sizes": {
+    "256x256": 15,
+    "512x512": 3049
+  },
+  "negative_pixel_count": 0,
+  "intensity_max_range": [
+    238,
+    12728
+  ],
+  "outliers_mean": 0,
+  "outliers_mask_frac": 11,
+  "phash_threshold": 4,
+  "near_duplicate_pairs": 742,
+  "near_duplicate_pairs_cross_patient": 81,
+  "expected": {
+    "files": 3064,
+    "patients": 233,
+    "meningioma": 708,
+    "glioma": 1426,
+    "pituitary": 930
+  }
+}

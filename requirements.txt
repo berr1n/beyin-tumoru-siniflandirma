@@ -1,0 +1,17 @@
+# Deneylerin yapıldığı ortam: Google Colab, Python 3.12, NVIDIA T4 (CUDA 13.0).
+# Sürümler outputs/environment_freeze.txt dosyasından alınmıştır.
+# Colab'da torch/torchvision CUDA derlemesi (+cu130) hazır gelir; yerel CPU kurulumunda
+# aynı sürümün CPU derlemesi kullanılabilir (predict.py CPU'da çalışır).
+torch==2.14.1
+torchvision==0.29.1
+timm==1.0.31
+optuna==5.1.0
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+scikit-learn==1.6.1
+scikit-image==0.26.0
+matplotlib==3.10.0
+pillow==13.0.0
+h5py==3.16.0
+ImageHash==4.3.2

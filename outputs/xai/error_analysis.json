@@ -1,0 +1,48 @@
+{
+  "most_confused_pairs": [
+    {
+      "count": 12,
+      "true": "meningioma",
+      "pred": "glioma"
+    },
+    {
+      "count": 5,
+      "true": "glioma",
+      "pred": "meningioma"
+    },
+    {
+      "count": 3,
+      "true": "pituitary",
+      "pred": "meningioma"
+    },
+    {
+      "count": 1,
+      "true": "glioma",
+      "pred": "pituitary"
+    },
+    {
+      "count": 0,
+      "true": "pituitary",
+      "pred": "glioma"
+    },
+    {
+      "count": 0,
+      "true": "meningioma",
+      "pred": "pituitary"
+    }
+  ],
+  "wrong_indices": [
+    19,
+    24,
+    32,
+    34,
+    36,
+    47,
+    48,
+    49,
+    50,
+    59,
+    60,
+    61
+  ]
+}

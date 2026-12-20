@@ -1,0 +1,16 @@
+{
+  "convnext_tiny_tuned_s42": {
+    "threshold_from_val": 0.862365186214447,
+    "test_coverage": 0.951271186440678,
+    "test_selective_error": 0.022271714922048998,
+    "test_full_error": 0.04449152542372881,
+    "aurc": 0.007896371825477677
+  },
+  "mwca_net_tuned_s42": {
+    "threshold_from_val": 0.8920539021492004,
+    "test_coverage": 0.9258474576271186,
+    "test_selective_error": 0.02517162471395881,
+    "test_full_error": 0.057203389830508475,
+    "aurc": 0.018270734623214636
+  }
+}

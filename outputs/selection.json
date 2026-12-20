@@ -1,0 +1,1 @@
+{"top3": ["convnext_tiny", "mobilenetv3_large", "inception_v3"], "hpo_models": ["convnext_tiny", "mobilenetv3_large", "inception_v3", "mwca_net"]}

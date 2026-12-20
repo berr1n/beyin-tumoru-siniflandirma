@@ -1,0 +1,19 @@
+{
+  "model": "inception_v3",
+  "best_value_val_macro_f1": 0.9559766763848397,
+  "best_params": {
+    "lr": 0.0007586734875988698,
+    "head_lr": 0.00027345329912698235,
+    "wd": 0.0029303890996121977,
+    "drop": 0.1406990841129892,
+    "label_smoothing": 0.05082578526552275,
+    "batch": 16,
+    "unfreeze_frac": 0.4765549961986134,
+    "balance": "weights"
+  },
+  "search_space": "lr[1e-5,1e-3]log, head_lr[1e-4,3e-3]log, wd[1e-6,1e-2]log, drop[0,0.5], label_smoothing[0,0.2], batch{16,32,64}, unfreeze_frac[0.2,1], balance{none,weights}",
+  "objective": "val macro F1",
+  "sampler": "TPE(seed=42)",
+  "frac": 0.5,
+  "epochs": 15
+}

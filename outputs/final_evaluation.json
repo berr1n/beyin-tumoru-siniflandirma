@@ -1,0 +1,77 @@
+{
+  "best_model": "convnext_tiny_tuned_s42",
+  "test_metrics": {
+    "accuracy": 0.9555084745762712,
+    "balanced_accuracy": 0.921000227270615,
+    "macro_precision": 0.937006907659879,
+    "macro_recall": 0.921000227270615,
+    "macro_f1": 0.9286384976525822,
+    "weighted_f1": 0.9549842842364925,
+    "kappa": 0.9214169058303074,
+    "mcc": 0.9216563024515501,
+    "macro_roc_auc": 0.9879427962827144,
+    "micro_roc_auc": 0.9941602628555013,
+    "macro_pr_auc": 0.9682536605956845,
+    "ece": 0.03614381025150668,
+    "brier": 0.06761767058517748,
+    "meningioma_precision": 0.8620689655172413,
+    "meningioma_recall": 0.8064516129032258,
+    "meningioma_f1": 0.8333333333333334,
+    "meningioma_specificity": 0.9804878048780488,
+    "glioma_precision": 0.9560439560439561,
+    "glioma_recall": 0.9775280898876404,
+    "glioma_f1": 0.9666666666666667,
+    "glioma_specificity": 0.9414634146341463,
+    "pituitary_precision": 0.9929078014184397,
+    "pituitary_recall": 0.9790209790209791,
+    "pituitary_f1": 0.9859154929577465,
+    "pituitary_specificity": 0.9969604863221885
+  },
+  "bootstrap_95ci": {
+    "accuracy": [
+      0.934322033898305,
+      0.972457627118644
+    ],
+    "balanced_accuracy": [
+      0.8822774865713117,
+      0.9518382863317842
+    ],
+    "macro_f1": [
+      0.8933519790912586,
+      0.9552492013329539
+    ],
+    "kappa": [
+      0.8847283778514233,
+      0.9502767921478663
+    ],
+    "mcc": [
+      0.8856190879216786,
+      0.9506057970987558
+    ],
+    "macro_roc_auc": [
+      0.9709476162891089,
+      0.9968552288865634
+    ]
+  },
+  "temperature": 0.7451253533363342,
+  "calibration": {
+    "ece_before": 0.03614381025150668,
+    "ece_after": 0.02709756400120461,
+    "brier_before": 0.06761767058517748,
+    "brier_after": 0.07068935182811971
+  },
+  "mcnemar_best_vs_second": {
+    "a": "convnext_tiny_tuned_s42",
+    "b": "mobilenetv3_large_tuned_s42",
+    "a_right_b_wrong": 14,
+    "a_wrong_b_right": 6,
+    "p_value": 0.11531829833984375
+  },
+  "mcnemar_full_vs_ablation": {
+    "a": "mwca_net_tuned_s42",
+    "b": "mwca_net_abl_nomultiscale_s42",
+    "a_right_b_wrong": 29,
+    "a_wrong_b_right": 4,
+    "p_value": 1.0928604751825333e-05
+  }
+}
